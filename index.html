@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Talleres y Refaccionaria Tesla Martínez — Todo lo que necesita tu auto, en un solo lugar. San Cristóbal de las Casas, Chiapas." />
+  <meta property="og:title" content="Talleres y Refaccionaria Tesla Martínez" />
+  <meta property="og:description" content="Mecánica, eléctrica, diagnóstico, suspensión, alineación y más. 3 sucursales en San Cristóbal de las Casas." />
+  <meta property="og:type" content="website" />
+  <title>Talleres y Refaccionaria Tesla Martínez</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-icon">⚡</span>
+        <div class="logo-text">
+          <span class="logo-main">Tesla Martínez</span>
+          <span class="logo-sub">Talleres & Refaccionaria</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#servicios" onclick="closeMenu()">Servicios</a></li>
+        <li><a href="#sucursales" onclick="closeMenu()">Sucursales</a></li>
+        <li><a href="#refaccionaria" onclick="closeMenu()">Refaccionaria</a></li>
+        <li><a href="#contacto" onclick="closeMenu()">Contacto</a></li>
+        <li>
+          <a href="https://wa.me/529671113296" target="_blank" class="btn-wa-nav" onclick="closeMenu()">
+            WhatsApp
+          </a>
+        </li>
+      </ul>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════ -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag reveal">San Cristóbal de las Casas, Chiapas</p>
+      <h1 class="hero-title reveal">
+        Todo lo que necesita<br><em>tu auto.</em>
+      </h1>
+      <p class="hero-sub reveal">Mecánica · Eléctrica · Diagnóstico · Suspensión · Alineación · Autoclima · Refacciones</p>
+      <div class="hero-ctas reveal">
+        <a href="https://wa.me/529671113296?text=Hola,%20me%20gustaría%20agendar%20una%20cita" target="_blank" class="btn-primary">
+          Agendar cita
+        </a>
+        <a href="#servicios" class="btn-outline">Ver servicios</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       QUICK NAV — 3 cards estilo Porsche
+  ══════════════════════════════════════════ -->
+  <section class="quick-nav">
+    <div class="container">
+      <div class="quick-grid">
+
+        <a href="#sucursales" class="quick-card reveal">
+          <img src="assets/images/card3/ubicacion.png" alt="Sucursales" loading="lazy" />
+          <div class="quick-card-overlay"></div>
+          <div class="quick-card-body">
+            <span class="quick-label">ubicaciones</span>
+            <div class="quick-bottom">
+              <span class="quick-title">3 talleres en San Cristóbal.</span>
+              <span class="quick-arrow">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#servicios" class="quick-card reveal">
+          <img src="assets/images/card3/servicio.png" alt="Servicios" loading="lazy" />
+          <div class="quick-card-overlay"></div>
+          <div class="quick-card-body">
+            <span class="quick-label">servicios</span>
+            <div class="quick-bottom">
+              <span class="quick-title">8 especialidades automotrices.</span>
+              <span class="quick-arrow">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#contacto" class="quick-card reveal">
+          <img src="assets/images/card3/contacto.png" alt="Contacto" loading="lazy" />
+          <div class="quick-card-overlay"></div>
+          <div class="quick-card-body">
+            <span class="quick-label">contacto</span>
+            <div class="quick-bottom">
+              <span class="quick-title">Respuesta inmediata por WhatsApp.</span>
+              <span class="quick-arrow">→</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       TAGLINE
+  ══════════════════════════════════════════ -->
+  <section class="tagline-section">
+    <div class="container">
+      <p class="tagline-text reveal">
+        Todo lo que tu auto necesita,<br>
+        <span>en un solo lugar.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SERVICIOS — Grid 2 columnas
+  ══════════════════════════════════════════ -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Lo que hacemos</p>
+        <h2>Nuestros Servicios</h2>
+        <p class="section-sub">Atención profesional para todo tipo de vehículo, con diagnóstico preciso y trabajo garantizado.</p>
+      </div>
+
+      <div class="services-pro-grid">
+
+        <a href="https://wa.me/529671113296?text=Hola,%20necesito%20mecánica%20general" target="_blank" class="service-pro-card reveal">
+          <img src="assets/images/servicios/mecanica.png" alt="Mecánica General" loading="lazy" />
+          <div class="service-pro-overlay"></div>
+          <div class="service-pro-body">
+            <span class="service-pro-icon">🔧</span>
+            <span class="service-pro-name">Mecánica<br>General.</span>
+            <div class="service-pro-bottom">
+              <p class="service-pro-desc">Motor, transmisión, embragues, cambios de aceite y mantenimiento preventivo.</p>
+              <span class="service-pro-arrow">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://wa.me/529671113296?text=Hola,%20necesito%20servicio%20eléctrico" target="_blank" class="service-pro-card reveal">
+          <img src="assets/images/servicios/electrica-automotriz.png" alt="Eléctrica Automotriz" loading="lazy" />
+          <div class="service-pro-overlay"></div>
+          <div class="service-pro-body">
+            <span class="service-pro-icon">⚡</span>
+            <span class="service-pro-name">Eléctrica<br>Automotriz.</span>
+            <div class="service-pro-bottom">
+              <p class="service-pro-desc">Sistemas de carga y arranque, cableado, sensores e instalaciones eléctricas.</p>
+              <span class="service-pro-arrow">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://wa.me/529671113296?text=Hola,%20necesito%20diagnóstico%20por%20escáner" target="_blank" class="service-pro-card reveal">
+          <img src="assets/images/servicios/diagnostico-escaner.png" alt="Diagnóstico por Escáner" loading="lazy" />
+          <div class="service-pro-overlay"></div>
+          <div class="service-pro-body">
+            <span class="service-pro-icon">🖥️</span>
+            <span class="service-pro-name">Diagnóstico<br>por Escáner.</span>
+            <div class="service-pro-bottom">
+              <p class="service-pro-desc">Lectura de códigos de falla, diagnóstico electrónico y programación de módulos.</p>
+              <span class="service-pro-arrow">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://wa.me/529671113296?text=Hola,%20necesito%20servicio%20de%20suspensión" target="_blank" class="service-pro-card reveal">
+          <img src="assets/images/servicios/suspension.png" alt="Suspensión" loading="lazy" />
+          <div class="service-pro-overlay"></div>
+          <div class="service-pro-body">
+            <span class="service-pro-icon">🔩</span>
+            <span class="service-pro-name">Suspensión.</span>
+            <div class="service-pro-bottom">
+              <p class="service-pro-desc">Amortiguadores, resortes, rótulas, terminales, bujes y tren delantero.</p>
+              <span class="service-pro-arrow">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://wa.me/529671113296?text=Hola,%20necesito%20alineación%20y%20balanceo" target="_blank" class="service-pro-card reveal">
+          <img src="assets/images/servicios/alineacion-balanceo.png" alt="Alineación y Balanceo" loading="lazy" />
+          <div class="service-pro-overlay"></div>
+          <div class="service-pro-body">
+            <span class="service-pro-icon">⚖️</span>
+            <span class="service-pro-name">Alineación<br>y Balanceo.</span>
+            <div class="service-pro-bottom">
+              <p class="service-pro-desc">Alineación computarizada y balanceo de ruedas para mayor seguridad.</p>
+              <span class="service-pro-arrow">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://wa.me/529671113296?text=Hola,%20necesito%20servicio%20de%20autoclima" target="_blank" class="service-pro-card reveal">
+          <img src="assets/images/servicios/autoclima.png" alt="Autoclima" loading="lazy" />
+          <div class="service-pro-overlay"></div>
+          <div class="service-pro-body">
+            <span class="service-pro-icon">❄️</span>
+            <span class="service-pro-name">Autoclima.</span>
+            <div class="service-pro-bottom">
+              <p class="service-pro-desc">Carga de gas, reparación de compresor, limpieza del sistema A/C.</p>
+              <span class="service-pro-arrow">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://wa.me/529671113296?text=Hola,%20necesito%20una%20afinación" target="_blank" class="service-pro-card reveal">
+          <img src="assets/images/servicios/afinacion.png" alt="Afinaciones" loading="lazy" />
+          <div class="service-pro-overlay"></div>
+          <div class="service-pro-body">
+            <span class="service-pro-icon">🔬</span>
+            <span class="service-pro-name">Afinaciones.</span>
+            <div class="service-pro-bottom">
+              <p class="service-pro-desc">Bujías, cables, filtros y revisión completa del sistema de encendido.</p>
+              <span class="service-pro-arrow">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://wa.me/529671113296?text=Hola,%20necesito%20refacciones" target="_blank" class="service-pro-card reveal">
+          <img src="assets/images/servicios/refacciones.png" alt="Venta de Refacciones" loading="lazy" />
+          <div class="service-pro-overlay"></div>
+          <div class="service-pro-body">
+            <span class="service-pro-icon">🛒</span>
+            <span class="service-pro-name">Venta de<br>Refacciones.</span>
+            <div class="service-pro-bottom">
+              <p class="service-pro-desc">Catálogo amplio de refacciones originales y alternativas de calidad.</p>
+              <span class="service-pro-arrow">→</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       NOSOTROS / BENEFICIOS
+  ══════════════════════════════════════════ -->
+  <section class="nosotros-strip" id="nosotros">
+    <div class="container">
+      <div class="nosotros-grid">
+
+        <div class="nosotros-text reveal">
+          <p class="section-tag">¿Por qué elegirnos?</p>
+          <h2>Experiencia, tecnología<br>y confianza.</h2>
+          <p>Somos un negocio familiar con más de 10 años atendiendo a los conductores de San Cristóbal. Equipo de diagnóstico moderno y honestidad en cada servicio.</p>
+          <ul class="beneficios-lista">
+            <li><span class="check">✓</span> Diagnóstico honesto sin cobros ocultos</li>
+            <li><span class="check">✓</span> Técnicos certificados en eléctrica automotriz</li>
+            <li><span class="check">✓</span> 3 sucursales para tu comodidad</li>
+            <li><span class="check">✓</span> Refacciones originales y de calidad</li>
+            <li><span class="check">✓</span> Garantía en todos los trabajos</li>
+            <li><span class="check">✓</span> Servicio a domicilio disponible</li>
+          </ul>
+          <a href="https://wa.me/529671113296" target="_blank" class="btn-primary">Hablar con un técnico</a>
+        </div>
+
+        <div class="nosotros-img-wrap reveal">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=85&fit=crop" alt="Mecánico trabajando" loading="lazy" />
+          <div class="nosotros-badge">
+            <span class="num stat-num" data-target="10">0</span>
+            <span>+ años de<br>experiencia</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SUCURSALES
+  ══════════════════════════════════════════ -->
+  <section class="section" id="sucursales">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Encuéntranos</p>
+        <h2>Nuestras Sucursales</h2>
+        <p class="section-sub">3 ubicaciones en San Cristóbal de las Casas para atenderte mejor.</p>
+      </div>
+
+      <div class="sucursales-grid">
+
+        <div class="sucursal-card reveal">
+          <div class="sucursal-header">
+            <div class="sucursal-num">01</div>
+            <div>
+              <h3>Autoeléctrica Tesla 1</h3>
+              <p class="sucursal-zona">Barrio de San Ramón</p>
+            </div>
+          </div>
+          <div class="sucursal-info">
+            <div class="suc-item">
+              <span class="suc-icon">📍</span>
+              <span>Diagonal Ramón Larráinzar #79, Barrio de San Ramón</span>
+            </div>
+            <div class="suc-item">
+              <span class="suc-icon">📞</span>
+              <a href="tel:9673648230">967-364-8230</a>
+            </div>
+          </div>
+          <div class="sucursal-servicios">
+            <span class="tag-serv">Mecánica</span>
+            <span class="tag-serv">Eléctrica</span>
+            <span class="tag-serv">Autoclima</span>
+            <span class="tag-serv">Diagnóstico</span>
+          </div>
+          <div class="sucursal-mapa">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3820.5!2d-92.6526033!3d16.7400011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ed459c6d4c074f%3A0x22eb6213cc9477f1!2sAUTO%20EL%C3%89CTRICA%20TESLA!5e0!3m2!1ses!2smx!4v1" width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+          <div class="sucursal-ctas">
+            <a href="tel:9673648230" class="btn-suc-call">📞 Llamar</a>
+            <a href="https://wa.me/529671113296?text=Hola,%20me%20interesa%20la%20sucursal%20Tesla%201" target="_blank" class="btn-suc-wa">💬 WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="sucursal-card reveal">
+          <div class="sucursal-header">
+            <div class="sucursal-num">02</div>
+            <div>
+              <h3>Autoeléctrica Tesla 2</h3>
+              <p class="sucursal-zona">Barrio de San Ramón</p>
+            </div>
+          </div>
+          <div class="sucursal-info">
+            <div class="suc-item">
+              <span class="suc-icon">📍</span>
+              <span>Prolongación Baja California #123, Barrio de San Ramón</span>
+            </div>
+            <div class="suc-item">
+              <span class="suc-icon">📞</span>
+              <a href="tel:9671413916">967-141-3916</a>
+            </div>
+          </div>
+          <div class="sucursal-servicios">
+            <span class="tag-serv">Mecánica general</span>
+            <span class="tag-serv">Alineación</span>
+            <span class="tag-serv">Autoclima</span>
+            <span class="tag-serv">Suspensión</span>
+          </div>
+          <div class="sucursal-mapa">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15282.0!2d-92.6526!3d16.7400!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ed45a!2sSan%20Crist%C3%B3bal%20de%20las%20Casas!5e0!3m2!1ses!2smx!4v1" width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+          <div class="sucursal-ctas">
+            <a href="tel:9671413916" class="btn-suc-call">📞 Llamar</a>
+            <a href="https://wa.me/529671113296?text=Hola,%20me%20interesa%20la%20sucursal%20Tesla%202" target="_blank" class="btn-suc-wa">💬 WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="sucursal-card reveal">
+          <div class="sucursal-header">
+            <div class="sucursal-num">03</div>
+            <div>
+              <h3>Refaccionaria Tesla</h3>
+              <p class="sucursal-zona">La Quinta San Martín</p>
+            </div>
+          </div>
+          <div class="sucursal-info">
+            <div class="suc-item">
+              <span class="suc-icon">📍</span>
+              <span>Carretera San Juan Chamula KM 3.5, La Quinta San Martín</span>
+            </div>
+            <div class="suc-item">
+              <span class="suc-icon">📞</span>
+              <a href="tel:9672865632">967-286-5632</a>
+            </div>
+          </div>
+          <div class="sucursal-servicios">
+            <span class="tag-serv">Refacciones</span>
+            <span class="tag-serv">Afinaciones</span>
+            <span class="tag-serv">Balatas</span>
+            <span class="tag-serv">Partes eléctricas</span>
+            <span class="tag-serv">🚗 A domicilio</span>
+          </div>
+          <div class="sucursal-mapa">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15282.0!2d-92.6626!3d16.7500!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ed45!2sSan%20Juan%20Chamula!5e0!3m2!1ses!2smx!4v1" width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+          <div class="sucursal-ctas">
+            <a href="tel:9672865632" class="btn-suc-call">📞 Llamar</a>
+            <a href="https://wa.me/529671113296?text=Hola,%20me%20interesa%20la%20Refaccionaria%20Tesla" target="_blank" class="btn-suc-wa">💬 WhatsApp</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       REFACCIONARIA
+  ══════════════════════════════════════════ -->
+  <section class="tagline-section" id="refaccionaria">
+    <div class="container">
+      <p class="tagline-text reveal">
+        Todo lo que tu auto necesita,<br>
+        <span>lo tenemos.</span>
+      </p>
+      <div style="margin-top:3rem; display:flex; flex-wrap:wrap; gap:1rem;">
+        <a href="https://wa.me/529671113296?text=Hola,%20busco%20una%20refacción" target="_blank" class="btn-primary reveal">Consultar disponibilidad</a>
+        <a href="tel:9672865632" class="btn-outline reveal">📞 967-286-5632</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       GALERÍA
+  ══════════════════════════════════════════ -->
+  <section class="section" id="galeria">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Nuestro trabajo</p>
+        <h2>Galería</h2>
+        <p class="section-sub">Conoce nuestras instalaciones y el trabajo que realizamos.</p>
+      </div>
+      <div class="galeria-grid">
+        <div class="galeria-item reveal">
+          <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=900&q=85&fit=crop" alt="Mecánico trabajando" loading="lazy" />
+        </div>
+        <div class="galeria-item reveal">
+          <img src="https://images.unsplash.com/photo-1517026575980-3e1e2dedeab4?w=700&q=85&fit=crop" alt="Motor de auto" loading="lazy" />
+        </div>
+        <div class="galeria-item reveal">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=700&q=85&fit=crop" alt="Auto en taller" loading="lazy" />
+        </div>
+        <div class="galeria-item reveal">
+          <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=700&q=85&fit=crop" alt="Servicio automotriz" loading="lazy" />
+        </div>
+        <div class="galeria-item reveal">
+          <img src="https://images.unsplash.com/photo-1504222490345-c075b7098024?w=700&q=85&fit=crop" alt="Taller mecánico" loading="lazy" />
+        </div>
+      </div>
+      <p class="galeria-nota reveal">📸 Próximamente fotos reales de nuestro taller</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       TESTIMONIOS
+  ══════════════════════════════════════════ -->
+  <section class="section" style="background:var(--bg-2); border-top:1px solid var(--border);" id="testimonios">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Lo que dicen</p>
+        <h2>Clientes satisfechos</h2>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem;">
+        <div class="testimonio-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Excelente servicio, me diagnosticaron el problema de forma rápida y honesta. Ya son mi taller de confianza."</p>
+          <div class="testimonio-autor">
+            <div class="autor-avatar">JM</div>
+            <span>Juan M. — Cliente frecuente</span>
+          </div>
+        </div>
+        <div class="testimonio-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Muy buena atención. El sistema eléctrico de mi camioneta quedó perfecto. Precios justos y trabajo de calidad."</p>
+          <div class="testimonio-autor">
+            <div class="autor-avatar">LC</div>
+            <span>Laura C. — San Cristóbal</span>
+          </div>
+        </div>
+        <div class="testimonio-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"La refaccionaria tiene todo. Encontré piezas que en otros lados no había. Los recomiendo 100%."</p>
+          <div class="testimonio-autor">
+            <div class="autor-avatar">RG</div>
+            <span>Roberto G. — Cliente</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       CONTACTO
+  ══════════════════════════════════════════ -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Contáctanos</p>
+        <h2>Estamos para ayudarte</h2>
+      </div>
+      <div class="contacto-grid">
+
+        <div class="contacto-form-wrap reveal">
+          <form id="contactForm">
+            <div style="display:flex;flex-direction:column;gap:1.25rem;">
+              <div class="form-group">
+                <label>Nombre completo</label>
+                <input type="text" placeholder="Tu nombre" required />
+              </div>
+              <div class="form-group">
+                <label>Teléfono</label>
+                <input type="tel" placeholder="Tu número de teléfono" required />
+              </div>
+              <div class="form-group">
+                <label>Servicio que necesitas</label>
+                <select required>
+                  <option value="" disabled selected>Selecciona un servicio</option>
+                  <option>Mecánica general</option>
+                  <option>Eléctrica automotriz</option>
+                  <option>Diagnóstico por escáner</option>
+                  <option>Suspensión</option>
+                  <option>Alineación y balanceo</option>
+                  <option>Autoclima</option>
+                  <option>Afinación</option>
+                  <option>Refacciones</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Mensaje (opcional)</label>
+                <textarea placeholder="Cuéntanos sobre tu vehículo o el problema..." rows="4"></textarea>
+              </div>
+              <button type="submit" class="btn-primary btn-full">Enviar por WhatsApp →</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="contacto-info reveal">
+          <div class="info-card">
+            <h3>Línea principal</h3>
+            <a href="https://wa.me/529671113296" target="_blank" class="info-wa">
+              <span>💬</span> 967-111-3296
+            </a>
+            <p>Disponible para citas y consultas</p>
+          </div>
+          <div class="info-card">
+            <h3>Horario</h3>
+            <p style="font-size:1rem;color:var(--white);font-weight:700;margin-bottom:4px;">Lunes a Sábado</p>
+            <p>🕘 9:00 am – 7:00 pm</p>
+          </div>
+          <div class="info-card">
+            <h3>Ubicaciones</h3>
+            <p>📍 3 talleres en San Cristóbal de las Casas, Chiapas</p>
+            <a href="#sucursales" class="ver-sucursales">Ver sucursales →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><span>⚡</span> Tesla Martínez</div>
+          <p>Talleres y Refaccionaria Tesla Martínez</p>
+          <p class="footer-slogan">"Todo lo que necesita tu auto, en un solo lugar"</p>
+        </div>
+        <div class="footer-links">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#servicios">Mecánica general</a></li>
+            <li><a href="#servicios">Eléctrica automotriz</a></li>
+            <li><a href="#servicios">Diagnóstico escáner</a></li>
+            <li><a href="#servicios">Alineación y balanceo</a></li>
+            <li><a href="#refaccionaria">Refaccionaria</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Sucursales</h4>
+          <ul>
+            <li><a href="#sucursales">Autoeléctrica Tesla 1</a></li>
+            <li><a href="#sucursales">Autoeléctrica Tesla 2</a></li>
+            <li><a href="#sucursales">Refaccionaria Tesla</a></li>
+          </ul>
+          <h4 style="margin-top:2rem;">Contacto</h4>
+          <ul>
+            <li><a href="https://wa.me/529671113296" target="_blank">WhatsApp: 967-111-3296</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Talleres y Refaccionaria Tesla Martínez. Todos los derechos reservados.</p>
+        <p>San Cristóbal de las Casas, Chiapas, México</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════
+       BOTÓN FLOTANTE WHATSAPP
+  ══════════════════════════════════════════ -->
+  <a href="https://wa.me/529671113296?text=Hola,%20me%20gustaría%20información%20sobre%20sus%20servicios" target="_blank" class="wa-float" id="waFloat" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="white" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

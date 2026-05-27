@@ -1,0 +1,18 @@
+{
+  "nombre": "Talleres y Refaccionaria Tesla Martínez",
+  "slogan": "Todo lo que necesita tu auto, en un solo lugar",
+  "propietario": "Alfredo Martínez",
+  "ciudad": "San Cristóbal de las Casas, Chiapas",
+  "pais": "México",
+  "whatsapp": "529671113296",
+  "whatsapp_display": "967-111-3296",
+  "horario": "Lunes a Sábado: 9:00 am – 7:00 pm",
+  "anos_experiencia": 10,
+  "num_sucursales": 3,
+  "num_servicios": 8,
+  "redes": {
+    "whatsapp": "https://wa.me/529671113296",
+    "facebook": "",
+    "instagram": ""
+  }
+}

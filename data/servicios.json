@@ -1,0 +1,74 @@
+[
+  {
+    "id": "mecanica-general",
+    "nombre": "Mecánica General",
+    "icono": "🔧",
+    "descripcion": "Motor, transmisión, embragues, cambios de aceite y mantenimiento preventivo completo.",
+    "imagen_keyword": "car,mechanic,engine",
+    "whatsapp_msg": "Hola, necesito mecánica general",
+    "sucursales": ["tesla-1", "tesla-2"]
+  },
+  {
+    "id": "electrica-automotriz",
+    "nombre": "Eléctrica Automotriz",
+    "icono": "⚡",
+    "descripcion": "Sistemas de carga y arranque, cableado, sensores, actuadores e instalaciones eléctricas.",
+    "imagen_keyword": "car,electrical,automotive",
+    "whatsapp_msg": "Hola, necesito servicio eléctrico",
+    "sucursales": ["tesla-1", "tesla-2"]
+  },
+  {
+    "id": "diagnostico-escaner",
+    "nombre": "Diagnóstico por Escáner",
+    "icono": "🖥️",
+    "descripcion": "Lectura de códigos de falla, diagnóstico electrónico avanzado y programación de módulos.",
+    "imagen_keyword": "car,diagnostic,scanner",
+    "whatsapp_msg": "Hola, necesito diagnóstico por escáner",
+    "sucursales": ["tesla-1"]
+  },
+  {
+    "id": "suspension",
+    "nombre": "Suspensión",
+    "icono": "🔩",
+    "descripcion": "Amortiguadores, resortes, rótulas, terminales, bujes y reparación completa del tren delantero.",
+    "imagen_keyword": "car,suspension,shock,absorber",
+    "whatsapp_msg": "Hola, necesito servicio de suspensión",
+    "sucursales": ["tesla-2"]
+  },
+  {
+    "id": "alineacion-balanceo",
+    "nombre": "Alineación y Balanceo",
+    "icono": "⚖️",
+    "descripcion": "Alineación computarizada, balanceo de ruedas y corrección de dirección para mayor seguridad.",
+    "imagen_keyword": "tire,wheel,alignment,balancing",
+    "whatsapp_msg": "Hola, necesito alineación y balanceo",
+    "sucursales": ["tesla-2"]
+  },
+  {
+    "id": "autoclima",
+    "nombre": "Autoclima",
+    "icono": "❄️",
+    "descripcion": "Carga de gas refrigerante, reparación de compresor, limpieza del sistema y diagnóstico A/C.",
+    "imagen_keyword": "car,air,conditioning,ac",
+    "whatsapp_msg": "Hola, necesito servicio de autoclima",
+    "sucursales": ["tesla-1", "tesla-2"]
+  },
+  {
+    "id": "afinaciones",
+    "nombre": "Afinaciones",
+    "icono": "🔬",
+    "descripcion": "Bujías, cables, filtros, revisión de sistema de encendido y optimización del rendimiento.",
+    "imagen_keyword": "spark,plug,engine,tuning",
+    "whatsapp_msg": "Hola, necesito una afinación",
+    "sucursales": ["refaccionaria"]
+  },
+  {
+    "id": "venta-refacciones",
+    "nombre": "Venta de Refacciones",
+    "icono": "🛒",
+    "descripcion": "Amplio catálogo de refacciones originales y alternativas. Balatas, partes eléctricas, suspensión y más.",
+    "imagen_keyword": "auto,parts,store,spare",
+    "whatsapp_msg": "Hola, necesito refacciones",
+    "sucursales": ["refaccionaria"]
+  }
+]

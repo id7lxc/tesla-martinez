@@ -1,0 +1,84 @@
+﻿/* NOSOTROS */
+.nosotros-strip {
+  background: var(--bg-2);
+  padding-block: var(--space-24);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.nosotros-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-16);
+  align-items: center;
+}
+.nosotros-text h2 {
+  font-size: clamp(2rem,4vw,3rem);
+  font-weight: var(--weight-black);
+  line-height: 1.1;
+  margin-bottom: var(--space-6);
+}
+.nosotros-text p {
+  color: var(--text-muted);
+  line-height: var(--line-relaxed);
+  margin-bottom: var(--space-8);
+}
+.beneficios-lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-10);
+}
+.beneficios-lista li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+  color: rgba(255,255,255,0.8);
+}
+.check {
+  width: 20px;
+  height: 20px;
+  background: var(--green-light);
+  color: var(--green);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: var(--weight-bold);
+  flex-shrink: 0;
+}
+.nosotros-img-wrap {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+}
+.nosotros-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.nosotros-badge {
+  position: absolute;
+  bottom: var(--space-5);
+  left: var(--space-5);
+  background: rgba(11,11,11,0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border-green);
+  border-radius: var(--radius);
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-1);
+}
+.nosotros-badge .num {
+  font-size: 2rem;
+  font-weight: var(--weight-black);
+  color: var(--green);
+  line-height: 1;
+}
+.nosotros-badge span { font-size: var(--text-sm); color: var(--text-muted); }
+@media (max-width: 768px) {
+  .nosotros-grid { grid-template-columns: 1fr; gap: var(--space-10); }
+}

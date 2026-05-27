@@ -1,0 +1,141 @@
+/* ============================================================
+   CARDS — Tarjetas reutilizables (servicios, sucursales, etc.)
+   ============================================================ */
+
+/* --- CARD BASE --- */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: all var(--transition);
+}
+
+.card:hover {
+  border-color: var(--border-green);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-green);
+}
+
+/* --- SERVICE CARD --- */
+.service-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition);
+}
+
+.service-card:hover {
+  border-color: var(--border-green);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-green);
+}
+
+.service-img {
+  position: relative;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+
+.service-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.service-card:hover .service-img img {
+  transform: scale(1.06);
+}
+
+.service-icon-badge {
+  position: absolute;
+  bottom: var(--space-3);
+  left: var(--space-3);
+  background: var(--green);
+  border-radius: var(--radius-sm);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  box-shadow: var(--shadow-green);
+}
+
+.service-body {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: var(--space-3);
+}
+
+.service-body h3 {
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+  color: var(--white);
+}
+
+.service-body p {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  line-height: var(--line-relaxed);
+  flex: 1;
+}
+
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  color: var(--green);
+  margin-top: auto;
+  transition: gap var(--transition);
+}
+
+.card-link:hover { gap: var(--space-2); }
+
+/* --- TESTIMONIO CARD --- */
+.testimonio-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  transition: all var(--transition);
+}
+
+.testimonio-card:hover {
+  border-color: var(--border-green);
+  box-shadow: var(--shadow-green);
+}
+
+.stars { color: #FFD700; font-size: var(--text-lg); letter-spacing: 2px; }
+
+.testimonio-autor {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: auto;
+}
+
+.autor-avatar {
+  width: 40px;
+  height: 40px;
+  background: var(--green);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-sm);
+  color: var(--white);
+  flex-shrink: 0;
+}

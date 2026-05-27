@@ -1,0 +1,39 @@
+[
+  {
+    "id": "tesla-1",
+    "numero": "01",
+    "nombre": "Autoeléctrica Tesla 1",
+    "zona": "Barrio de San Ramón",
+    "direccion": "Diagonal Ramón Larráinzar #79, Barrio de San Ramón",
+    "telefono": "9673648230",
+    "telefono_display": "967-364-8230",
+    "whatsapp_msg": "Hola, me interesa la sucursal Tesla 1",
+    "servicios": ["Mecánica", "Eléctrica", "Autoclima", "Diagnóstico"],
+    "maps_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3820.5!2d-92.6526033!3d16.7400011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ed459c6d4c074f%3A0x22eb6213cc9477f1!2sAUTO%20EL%C3%89CTRICA%20TESLA!5e0!3m2!1ses!2smx!4v1"
+  },
+  {
+    "id": "tesla-2",
+    "numero": "02",
+    "nombre": "Autoeléctrica Tesla 2",
+    "zona": "Barrio de San Ramón",
+    "direccion": "Prolongación Baja California #123, Barrio de San Ramón",
+    "telefono": "9671413916",
+    "telefono_display": "967-141-3916",
+    "whatsapp_msg": "Hola, me interesa la sucursal Tesla 2",
+    "servicios": ["Mecánica general", "Alineación", "Autoclima", "Suspensión"],
+    "maps_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15282.0!2d-92.6526!3d16.7400!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ed45a!2sSan%20Crist%C3%B3bal%20de%20las%20Casas!5e0!3m2!1ses!2smx!4v1"
+  },
+  {
+    "id": "refaccionaria",
+    "numero": "03",
+    "nombre": "Refaccionaria Tesla",
+    "zona": "La Quinta San Martín",
+    "direccion": "Carretera San Juan Chamula KM 3.5, La Quinta San Martín",
+    "telefono": "9672865632",
+    "telefono_display": "967-286-5632",
+    "whatsapp_msg": "Hola, me interesa la Refaccionaria Tesla",
+    "servicios": ["Refacciones", "Afinaciones", "Balatas", "Partes eléctricas"],
+    "domicilio": true,
+    "maps_embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15282.0!2d-92.6626!3d16.7500!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ed45!2sSan%20Juan%20Chamula!5e0!3m2!1ses!2smx!4v1"
+  }
+]

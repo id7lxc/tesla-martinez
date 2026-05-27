@@ -1,0 +1,112 @@
+/* ============================================================
+   DESIGN SYSTEM — Tesla Martínez
+   Fuente única de verdad para todos los estilos.
+   Cambiar aquí afecta toda la web automáticamente.
+   ============================================================ */
+
+:root {
+
+  /* --- COLORES PRINCIPALES --- */
+  --green:        #00A651;
+  --green-dark:   #007A3D;
+  --green-light:  rgba(0, 166, 81, 0.12);
+  --green-glow:   rgba(0, 166, 81, 0.25);
+  --black:        #0B0B0B;
+  --black-2:      #111111;
+  --black-3:      #1A1A1A;
+  --black-4:      #222222;
+  --white:        #FFFFFF;
+  --gray:         #A0A0A0;
+  --gray-2:       #666666;
+  --gray-3:       #333333;
+
+  /* --- SEMÁNTICOS (usar estos en los componentes) --- */
+  --bg:           var(--black);
+  --bg-2:         var(--black-2);
+  --bg-3:         var(--black-3);
+  --bg-card:      var(--black-4);
+  --text:         var(--white);
+  --text-muted:   var(--gray);
+  --border:       rgba(255, 255, 255, 0.08);
+  --border-green: rgba(0, 166, 81, 0.3);
+
+  /* --- TIPOGRAFÍA --- */
+  --font:         Helvetica, Arial, sans-serif;
+  --font-mono:    'Courier New', monospace;
+
+  --text-xs:      0.75rem;
+  --text-sm:      0.875rem;
+  --text-base:    1rem;
+  --text-lg:      1.125rem;
+  --text-xl:      1.25rem;
+  --text-2xl:     1.5rem;
+  --text-3xl:     2rem;
+  --text-4xl:     2.75rem;
+  --text-5xl:     3.5rem;
+
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-bold:   700;
+  --weight-black:  900;
+
+  --line-tight:   1.2;
+  --line-normal:  1.5;
+  --line-relaxed: 1.7;
+
+  /* --- ESPACIADOS --- */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* --- LAYOUT --- */
+  --max-w:        1280px;
+  --max-w-sm:     640px;
+  --max-w-md:     768px;
+  --max-w-lg:     1024px;
+
+  /* --- BORDES --- */
+  --radius-sm:    6px;
+  --radius:       12px;
+  --radius-lg:    20px;
+  --radius-xl:    32px;
+  --radius-full:  9999px;
+
+  /* --- SOMBRAS --- */
+  --shadow-sm:    0 2px 8px rgba(0,0,0,0.3);
+  --shadow:       0 4px 20px rgba(0,0,0,0.4);
+  --shadow-lg:    0 8px 40px rgba(0,0,0,0.5);
+  --shadow-green: 0 0 20px rgba(0,166,81,0.3);
+  --shadow-green-lg: 0 0 40px rgba(0,166,81,0.2);
+
+  /* --- TRANSICIONES --- */
+  --transition-fast:   0.15s ease;
+  --transition:        0.3s cubic-bezier(.4,0,.2,1);
+  --transition-slow:   0.5s cubic-bezier(.4,0,.2,1);
+
+  /* --- NAVBAR --- */
+  --navbar-h: 72px;
+
+  /* --- Z-INDEX --- */
+  --z-base:    1;
+  --z-dropdown: 100;
+  --z-sticky:  200;
+  --z-navbar:  300;
+  --z-modal:   400;
+  --z-toast:   500;
+}
+
+/* --- RESPONSIVE BREAKPOINTS (para referencia en media queries)
+   --bp-sm:  640px
+   --bp-md:  768px
+   --bp-lg:  1024px
+   --bp-xl:  1280px
+   ----------------------------------------------------------- */

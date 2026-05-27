@@ -1,0 +1,17 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.code-workspace
+
+# Dependencias futuras (si se usa Node)
+node_modules/
+.env
+.env.local
+
+# Build futuro
+dist/
+build/

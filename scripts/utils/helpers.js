@@ -1,0 +1,2 @@
+﻿/* HELPERS — Funciones utilitarias compartidas */
+

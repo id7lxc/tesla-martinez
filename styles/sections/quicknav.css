@@ -1,0 +1,126 @@
+/* ============================================================
+   QUICK NAV — 3 cards de navegación estilo Porsche
+   ============================================================ */
+
+.quick-nav {
+  background: var(--bg);
+  padding-block: var(--space-16);
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+.quick-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  display: block;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.quick-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.quick-card:hover img { transform: scale(1.06); }
+
+.quick-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(11,11,11,0.08) 0%,
+    rgba(11,11,11,0.75) 100%
+  );
+}
+
+.quick-card-body {
+  position: absolute;
+  inset: 0;
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.quick-label {
+  align-self: flex-end;
+  font-size: clamp(1.1rem, 2.5vw, 1.75rem);
+  font-weight: var(--weight-black);
+  color: rgba(255,255,255,0.95);
+  letter-spacing: -0.01em;
+}
+
+.quick-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.quick-title {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  color: var(--white);
+  line-height: var(--line-tight);
+  max-width: 65%;
+}
+
+.quick-arrow {
+  width: 40px;
+  height: 40px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 1.1rem;
+  transition: all var(--transition);
+  flex-shrink: 0;
+}
+
+.quick-card:hover .quick-arrow {
+  background: var(--green);
+  border-color: var(--green);
+  box-shadow: var(--shadow-green);
+}
+
+/* TAGLINE */
+.tagline-section {
+  padding-block: var(--space-20);
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.tagline-text {
+  font-size: clamp(1.75rem, 4.5vw, 3.5rem);
+  font-weight: var(--weight-black);
+  color: var(--white);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  max-width: 900px;
+}
+
+.tagline-text span { color: var(--green); }
+
+@media (max-width: 768px) {
+  .quick-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+  .quick-card { aspect-ratio: 16/9; }
+  .quick-label { font-size: 1.25rem; }
+}

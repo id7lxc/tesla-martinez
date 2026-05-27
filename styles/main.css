@@ -1,0 +1,18 @@
+/* ============================================================
+   MAIN — Importa todos los estilos en orden correcto
+   ============================================================ */
+
+@import './variables.css';
+@import './base.css';
+@import './components/navbar.css';
+@import './components/buttons.css';
+@import './components/cards.css';
+@import './components/forms.css';
+@import './sections/hero.css';
+@import './sections/quicknav.css';
+@import './sections/servicios.css';
+@import './sections/nosotros.css';
+@import './sections/sucursales.css';
+@import './sections/galeria.css';
+@import './sections/contacto.css';
+@import './sections/footer.css';

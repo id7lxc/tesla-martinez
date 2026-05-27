@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "iniciales": "JM",
+    "nombre": "Juan M.",
+    "referencia": "Cliente frecuente",
+    "estrellas": 5,
+    "texto": "Excelente servicio, me diagnosticaron el problema de forma rápida y honesta. Ya son mi taller de confianza."
+  },
+  {
+    "id": 2,
+    "iniciales": "LC",
+    "nombre": "Laura C.",
+    "referencia": "San Cristóbal",
+    "estrellas": 5,
+    "texto": "Muy buena atención. El sistema eléctrico de mi camioneta quedó perfecto. Precios justos y trabajo de calidad."
+  },
+  {
+    "id": 3,
+    "iniciales": "RG",
+    "nombre": "Roberto G.",
+    "referencia": "Cliente",
+    "estrellas": 5,
+    "texto": "La refaccionaria tiene todo. Encontré piezas que en otros lados no había. Los recomiendo 100%."
+  }
+]
